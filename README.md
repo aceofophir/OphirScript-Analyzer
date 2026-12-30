@@ -1,7 +1,8 @@
-# OphirScript Analyzer (Ace.Besmonte)
+# OphirScript Analyzer
 
-JavaScript support for `.oph` files.
+[OphirScript Analyzer](https://marketplace.visualstudio.com/items?itemName=AceBesmonte.OphirScript-Analyzer)
 
+- OphirScript support -- `.oph` files.
 - Syntax highlighting, brackets, comments, auto-closing pairs
 - Go to Definition (F12 / Ctrl+Click), including on import paths
 - `import` / `require` between `.oph` and `.js` files (`'./a.oph'`, `'./a'`, `'./folder'`)
@@ -22,3 +23,4 @@ JavaScript support for `.oph` files.
 Note: this is editor support only. It does not run `.oph` files.
 Plain `.js` files that import `.oph` are still analyzed by VS Code's built-in
 JavaScript support, which does not resolve `.oph`.
+
