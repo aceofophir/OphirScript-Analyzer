@@ -1,0 +1,1 @@
+{ "name": "OPH", "scopeName": "source.oph", "patterns": [{ "include": "source.js" }] }

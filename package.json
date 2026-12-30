@@ -1,0 +1,66 @@
+{
+  "name": "Besmonte",
+  "publisher": "Ace",
+  "displayName": "OphirScript Analyzer",
+  "description": "JavaScript highlighting and IntelliSense for OphirScript (.oph) files",
+  "version": "1.0.1",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onLanguage:oph"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "oph",
+        "aliases": [
+          "OphirScript",
+          "oph"
+        ],
+        "extensions": [
+          ".oph"
+        ],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./images/icon.png",
+          "dark": "./images/icon.png"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "oph",
+        "scopeName": "source.oph",
+        "path": "./syntaxes/oph.tmLanguage.json"
+      }
+    ],
+    "breakpoints": [
+      {
+        "language": "oph"
+      }
+    ],
+    "configuration": {
+      "title": "OphirScript",
+      "properties": {
+        "oph.checkTypes": {
+          "type": "boolean",
+          "default": false,
+          "description": "Also report type and undefined-name errors, not only syntax errors."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "package": "vsce package"
+  },
+  "dependencies": {
+    "typescript": "~5.9.0"
+  },
+  "icon": "images/icon.png"
+}
